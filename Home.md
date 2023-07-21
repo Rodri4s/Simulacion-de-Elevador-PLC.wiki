@@ -3,6 +3,8 @@ Es un proyecto desarrollado por:
 * **[Rodrigo Rodas Barrera](https://github.com/Rodri4s)**  
 * **[Carolina Zertuche]()** 
 
+Se realizó una comunicación entre el PLCSIM Advanced V3.0 con el software Tia Portal V17, conectando ambos dispositivos a la misma conexión ethernet. Utilizando un controlador SIMATIC S7-1500
+
 # Prototipo  
 Esperar unos segundos para cargar el video.  
 ![](https://github.com/Rodri4s/Simulacion-de-Elevador-PLC/blob/main/Imagenes/Video%20-%20Prototipo%20PLC.gif)
