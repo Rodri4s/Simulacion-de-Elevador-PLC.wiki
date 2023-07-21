@@ -3,7 +3,7 @@ Es un proyecto desarrollado por:
 * **[Rodrigo Rodas Barrera](https://github.com/Rodri4s)**  
 * **[Carolina Zertuche]()** 
 
-Se realizó una comunicación entre el PLCSIM Advanced V3.0 con el software Tia Portal V17, conectando ambos dispositivos a la misma conexión ethernet. Utilizando un controlador SIMATIC S7-1500
+Se realizó una simulación de una máquina virtual de un elevador utilizando una comunicación entre el PLCSIM Advanced V3.0 y el software Tia Portal V17, conectando ambos dispositivos a la misma conexión ethernet. Permitiendo que este subiera y bajara por cuatro niveles a través de los botones interiores y exteriores, al igual que un botón de paro de emergencia para detener el elevador.
 
 # Prototipo  
 Esperar unos segundos para cargar el video.  
