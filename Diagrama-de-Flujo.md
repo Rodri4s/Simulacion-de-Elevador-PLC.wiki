@@ -1,0 +1,1 @@
+![](https://github.com/Rodri4s/Simulacion-de-Elevador-PLC/blob/main/Imagenes/DiagramaFlujo.jpg)
