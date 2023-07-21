@@ -6,6 +6,6 @@ Y estas se basaron en la programación de escalera junto a relaciones AND, OR, X
 
 ![](https://github.com/Rodri4s/Simulacion-de-Elevador-PLC/blob/main/Imagenes/EjemploEscalera.jpg)
 
-Además, en la [documentación]() se puede observar el resto de la programación y más información a detalle.
+Además, en la [documentación](https://github.com/Rodri4s/Simulacion-de-Elevador-PLC/blob/main/Final%20Proyect%20PLC_A00827047%20y%20A01720511.pdf) se puede observar el resto de la programación y más información a detalle.
 
 # [Regresar a Home](https://github.com/Rodri4s/Simulacion-de-Elevador-PLC/wiki)
