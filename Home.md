@@ -7,7 +7,7 @@ Se realizó una simulación de una máquina virtual de un elevador utilizando un
 
 # Fases del Proyecto
 * **[Tags](https://github.com/Rodri4s/Simulacion-de-Elevador-PLC/wiki/Tags)**
-* **[Programación Escalera](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Software)**
+* **[Programación Escalera](https://github.com/Rodri4s/Simulacion-de-Elevador-PLC/wiki/Programaci%C3%B3n-Escalera)**
 * **[Diagrama de Flujo](https://github.com/Rodri4s/Emprendimiento-Tecnologico/wiki/Modelado-de-Piezas-3D)**
 
 # Prototipo  
