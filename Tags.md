@@ -6,3 +6,5 @@ Para generar la comunicación entre el Tia Portal y la Máquina Virtual, primero
 
 # Outputs
 ![](https://github.com/Rodri4s/Simulacion-de-Elevador-PLC/blob/main/Imagenes/Outputs.jpg)
+
+# [Regresar a Home](https://github.com/Rodri4s/Simulacion-de-Elevador-PLC/wiki)
